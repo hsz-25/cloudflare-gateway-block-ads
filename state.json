@@ -1,9 +1,9 @@
 {
   "capacity_blockers": [],
   "domains": {
-    "home_only": 13886,
-    "personal_only": 56108,
-    "shared": 178938
+    "home_only": 12398,
+    "personal_only": 52179,
+    "shared": 175089
   },
   "downgraded": [],
   "networks": {
@@ -16,10 +16,10 @@
     ]
   },
   "selection_sha256": "7948a40b68caf6eb2d583a08818c780dea71665e5c73072d4c5fbe223433e661",
-  "synced_at": "2026-12-06T14:05:59Z",
+  "synced_at": "2026-12-07T00:07:58Z",
   "tier_sha256": {
-    "Block ads - Home": "8606748348a44bd075b881dc084cd4d3f8dfe845c154cd0fda5119dd1e29cdf5",
-    "Block ads - Personal": "b9b88dabce968e7bcd3d412a18f59519e191c5d410b9588461f5514bf24fd30e",
-    "Block ads - Shared": "eaea42059f2a0eeb9bf4c0bb542b1836267323a9f260391aafe5dda8965f1d6c"
+    "Block ads - Home": "c1fc7d57c8a3ce7fb1d109795a32ef88aa59eaca40d2e227afd3055c28e03b5e",
+    "Block ads - Personal": "3351ed757a4f9e51821e1ef0cd7649c465dc5e92af402bfc9b546499755487a4",
+    "Block ads - Shared": "1a8dddb0d934062ba4dc7955c26e523679833c47d4bbd2a3077e88b89b8a5620"
   }
 }
